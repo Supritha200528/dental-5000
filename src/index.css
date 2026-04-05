@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-primary: #000000;
+  --color-brand-accent: #00FF94; /* A fresh dental-mint green */
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black antialiased selection:bg-brand-accent/30;
+  }
+}
+
+/* Custom utility for dotted grid lines */
+.bg-dotted-grid {
+  background-image: radial-gradient(circle, #e5e7eb 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.border-dotted-custom {
+  border-style: dotted;
+  border-width: 1px;
+  border-color: #e5e7eb;
+}
